@@ -1,0 +1,153 @@
+/* ===== CUSTOMIZABLE COLOR VARIABLE ===== */
+:root{
+  --page-bg-color: #ccb54e; /* এখানে তোমার পছন্দের color দিতে পারো */
+}
+
+/* GENERAL */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background: var(--page-bg-color);
+  color:#222;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  height:60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 8%;
+  background:rgb(0, 26, 255); /* navbar color */
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+  z-index:1000;
+}
+
+.logo{
+  font-weight:700;
+  font-size:1.2rem;
+  color:#ffffff;
+}
+
+.nav-links a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#ffffff;
+  font-weight:500;
+  position:relative;
+}
+
+.nav-links a.active::after,
+.nav-links a:hover::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:100%;
+  height:2px;
+  background:#1c43c4;
+}
+
+/* HERO FULL WIDTH IMAGE */
+.about-hero{
+  position:relative;
+  height:80vh;
+  margin-top:56px;
+}
+
+.about-hero img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.hero-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:#0004ff;
+}
+
+.hero-overlay h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.hero-overlay p{
+  font-size:1.1rem;
+  opacity:.9;
+}
+
+/* IMAGE + TEXT SECTION */
+.about-section{
+  padding:90px 0;
+  background: var(--page-bg-color);
+}
+
+.about-section img{
+  width:100%;
+  max-height:520px;
+  object-fit:cover;
+}
+
+.about-text{
+  max-width:900px;
+  margin:50px auto 0;
+  padding:0 20px;
+  text-align:center;
+}
+
+.about-text h2{
+  font-size:2rem;
+  margin-bottom:16px;
+  color:#111827;
+}
+
+.about-text p{
+  font-size:1.05rem;
+  line-height:1.7;
+  color:#374151;
+}
+
+/* VIDEO SECTION */
+.about-video{
+  padding:90px 20px;
+  background: var(--page-bg-color);
+  text-align:center;
+}
+
+.about-video h2{
+  font-size:2.1rem;
+  margin-bottom:30px;
+  color:#111827;
+}
+
+.about-video video{
+  width:100%;
+  max-width:900px;
+  border-radius:18px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero-overlay h1{
+    font-size:2.1rem;
+  }
+
+  .about-text h2{
+    font-size:1.6rem;
+  }
+}
